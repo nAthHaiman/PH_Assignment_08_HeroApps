@@ -1,6 +1,8 @@
 import React from 'react';
 import { NavLink } from 'react-router';
 import logoImg from '../../assets/logo.png'
+import githubImg from '../../assets/github.png'
+import { Link } from 'react-router';
 
 const Header = () => {
     return (
@@ -14,26 +16,37 @@ const Header = () => {
                         <ul
                             tabindex="0"
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                            <NavLink> <li>Home</li></NavLink>
-                            <NavLink> <li>Apps</li></NavLink>
+                            <NavLink to='/'
+                                className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
+                                <li className=''>Home</li></NavLink>
+
+                            <NavLink to='/apps'
+                                className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
+                                <li className='' >Apps</li></NavLink>
                             <NavLink> <li>Installation</li></NavLink>
                         </ul>
                     </div>
                     <div className='flex items-center justify-center gap-1'>
-                        <img className='h-[35px] w-[35px]' src={logoImg} alt="" srcset="" />
-                        <a className="text-2xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a>
+                        <img className='h-[30px] w-[30px]' src={logoImg} alt="" srcset="" />
+                        <Link><a className="text-xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a></Link>
+
                     </div>
-                   
+
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1">
-                        <NavLink> <li>Home</li></NavLink>
-                        <NavLink> <li>Apps</li></NavLink>
+                    <ul className="menu menu-horizontal gap-4 px-1">
+                        <NavLink to='/'
+                            className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
+                            <li className=''>Home</li></NavLink>
+
+                        <NavLink to='/apps'
+                            className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
+                            <li className='' >Apps</li></NavLink>
                         <NavLink> <li>Installation</li></NavLink>
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a href='' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white">Contribute</a>
+                    <a href='https://github.com/nAthHaiman/PH_Assignment_08_HeroApps' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"><span><img src={githubImg} alt="" /></span>Contribute</a>
                 </div>
             </div>
         </div>
