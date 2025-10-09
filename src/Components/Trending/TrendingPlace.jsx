@@ -1,15 +1,17 @@
 import React from 'react';
 import downloadIcon from '../../assets/icon-downloads.png'
 import ratingIcon from '../../assets/icon-ratings.png'
+import { Link } from 'react-router';
 const TrendingPlace = ({ singleData }) => {
 
-    console.log(singleData)
+    // console.log(singleData)
 
     const number = singleData.downloads
     let numberM = number / 1000000
 
     return (
         <div>
+             <Link to={`/appdetails/${singleData.id}`}>
             <div className="px-2.5 pt-2 card bg-base-100 w-80 h-70 shadow-2xl border-gray-300 border-1">
                 <figure>
                     <img className='h-40 w-80' 
@@ -24,6 +26,7 @@ const TrendingPlace = ({ singleData }) => {
                     </div>
                 </div>
             </div>
+            </Link>
             
         </div>
     );

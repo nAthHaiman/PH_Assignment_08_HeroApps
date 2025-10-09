@@ -23,14 +23,17 @@ const Header = () => {
                             <NavLink to='/apps'
                                 className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
                                 <li className='' >Apps</li></NavLink>
-                            <NavLink> <li>Installation</li></NavLink>
+                            <NavLink to='/installed'
+                             className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}> <li>Installation</li></NavLink>
                         </ul>
                     </div>
+                   <Link>
                     <div className='flex items-center justify-center gap-1'>
+                        
                         <img className='h-[30px] w-[30px]' src={logoImg} alt="" srcset="" />
-                        <Link><a className="text-xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a></Link>
-
+                        <a className="text-xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</a>
                     </div>
+                    </Link>
 
                 </div>
                 <div className="navbar-center hidden lg:flex">
@@ -42,11 +45,12 @@ const Header = () => {
                         <NavLink to='/apps'
                             className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}>
                             <li className='' >Apps</li></NavLink>
-                        <NavLink> <li>Installation</li></NavLink>
+                         <NavLink to='/installed'
+                             className={({ isActive }) => isActive ? 'text-blue-500 font-bold border-b-2 border-blue-600' : 'text-gray-600 hover:text-blue-600'}> <li>Installation</li></NavLink>
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a href='https://github.com/nAthHaiman/PH_Assignment_08_HeroApps' className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"><span><img src={githubImg} alt="" /></span>Contribute</a>
+                    <a href='https://github.com/nAthHaiman/PH_Assignment_08_HeroApps'  target="_blank" className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"><span><img src={githubImg} alt="" /></span>Contribute</a>
                 </div>
             </div>
         </div>

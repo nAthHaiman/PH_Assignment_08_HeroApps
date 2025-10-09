@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
-import { useLoaderData } from 'react-router';
+// import { useLoaderData } from 'react-router';
 import Apps from '../Apps/Apps';
+import useApplications from '../../Hook/Hook';
 
 const AllApps = () => {
 
-    const allAppsData = useLoaderData();
+    const {applications , loading} = useApplications();
+    const allAppsData = applications;
+
     const [search , setSearch ] = useState('')
     
     const input = search.trim(' ').toLowerCase();
@@ -14,6 +17,9 @@ const AllApps = () => {
     const handleSearch = e=>{
             setSearch(e.target.value);
     }
+    
+   if (loading) return  <p className='flex justify-center mt-[4em]'><span className=" loading loading-infinity loading-xl"></span></p>
+        
     return (
         <div>
             <h3 className='text-3xl font-bold text-center mt-3'>Our All Applications</h3>
