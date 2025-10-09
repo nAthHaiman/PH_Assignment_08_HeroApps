@@ -3,6 +3,7 @@ import { getStoredApps, removeFromStore } from '../../Utilities/Utilities';
 import Installed from './Installed';
 import { useLoaderData } from 'react-router';
 import useApplications from '../../Hook/Hook';
+import { toast } from 'react-toastify';
 
 const InstallList = () => {
 
@@ -37,6 +38,7 @@ const InstallList = () => {
         removeFromStore(id);
         const remainData = installed.filter(individual => individual.id !== id)
         setInstalled(remainData)
+        toast('Uninstall Sucessfully')
     };
 
       if (loading) return  <p className='flex justify-center mt-[4em]'><span className=" loading loading-infinity loading-xl"></span></p>
