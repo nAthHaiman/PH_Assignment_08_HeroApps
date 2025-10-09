@@ -8,11 +8,12 @@ const Installed = ({ single , handleRemove }) => {
     const number = single.downloads
     let numberDownload = number / 1000000
 
-        
+
 
     return (
-        <div className='bg-blue-200 flex justify-between mb-4 px-3 py-3 items-center'>
-            <div className='flex gap-4 items-center'>
+        <div className='bg-white flex flex-col md:flex-row justify-between mb-4 p-4 md:p-3 items-center border-1 border- rounded-2xl '>
+            <div className='flex  gap-10 md:gap-4 items-center mb-3 md:mb-0 
+            '>
                 <img className='w-[120px] h-[70px]' src={single.image} alt="" />
                 <div>
                     <h3 className='mb-3'>{single.title}</h3>

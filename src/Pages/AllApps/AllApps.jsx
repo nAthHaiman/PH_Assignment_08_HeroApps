@@ -2,24 +2,27 @@ import React, { useState } from 'react';
 // import { useLoaderData } from 'react-router';
 import Apps from '../Apps/Apps';
 import useApplications from '../../Hook/Hook';
+import notFoundImg from '../../assets/App-Error.png'
+import { Link } from 'react-router';
 
 const AllApps = () => {
 
-    const {applications , loading} = useApplications();
+    const { applications, loading } = useApplications();
     const allAppsData = applications;
 
-    const [search , setSearch ] = useState('')
-    
+    const [search, setSearch] = useState('')
+
     const input = search.trim(' ').toLowerCase();
-    const product = input? allAppsData.filter(single => single.title.toLowerCase().includes(input)) : allAppsData ;
+    const product = input ? allAppsData.filter(single => single.title.toLowerCase().includes(input)) : allAppsData;
 
 
-    const handleSearch = e=>{
-            setSearch(e.target.value);
+
+    const handleSearch = e => {
+        setSearch(e.target.value);
     }
-    
-   if (loading) return  <p className='flex justify-center mt-[4em]'><span className=" loading loading-infinity loading-xl"></span></p>
-        
+
+    if (loading) return <p className='flex justify-center mt-[4em]'><span className=" loading loading-infinity loading-xl"></span></p>
+
     return (
         <div>
             <h3 className='text-3xl font-bold text-center mt-3'>Our All Applications</h3>
@@ -42,9 +45,23 @@ const AllApps = () => {
                     <input type="search" required placeholder="Search" />
                 </label>
             </div>
-            <div className='grid grid-cols-1 md:grid-cols-4 justify-items-center mx-auto gap-2 md:mt-6 gap-y-3'>
-                {
-                    product.map(app => <Apps app={app}></Apps>)
+            <div >
+
+                {product.length > 0
+                    ? <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-items-center mx-auto gap-2 md:mt-6 gap-y-3'>
+                        {
+                        product.map(app => <Apps key={app.id} app={app} />)
+                        }
+                        </div>
+                    : (
+                        <div className='text-center mx-auto text-2xl'>
+                            <img className='mx-auto max-w-[300px]' src={notFoundImg} alt="" />
+                            <h3 className='text-3xl font-semibold mt-5 mb-3'>OPPS!! APP NOT FOUND</h3>
+                            <p className='text-sm opacity-70 mb-2.5'>The App you are requesting is not found on our system.  please try another apps</p>
+                            <Link to='/'>
+                                <button className='btn mt-1.5 p-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white'>Go Back</button>
+                            </Link>
+                        </div>)
                 }
             </div>
         </div>

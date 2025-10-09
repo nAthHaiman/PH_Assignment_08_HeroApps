@@ -12,7 +12,7 @@ const TrendingPlace = ({ singleData }) => {
     return (
         <div>
              <Link to={`/appdetails/${singleData.id}`}>
-            <div className="px-2.5 pt-2 card bg-base-100 w-80 h-70 shadow-2xl border-gray-300 border-1">
+            <div className="px-2.5 pt-2 card bg-base-100 w-75 h-65 shadow-2xl border-gray-300 border-1">
                 <figure>
                     <img className='h-40 w-80' 
                         src={singleData.image}

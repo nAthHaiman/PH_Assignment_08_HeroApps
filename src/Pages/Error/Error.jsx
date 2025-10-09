@@ -11,7 +11,6 @@ const Error = () => {
             <Link to='/'>
                 <button className='btn mt-1.5 p-3 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white'>Go Back</button>
             </Link>
-
         </div>
     );
 };

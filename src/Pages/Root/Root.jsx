@@ -8,7 +8,7 @@ const Root = () => {
 
 
     return (
-        <div className='max-w-[1300px] mx-auto'>
+        <div className='max-w-[1300px] mx-auto md:mx-auto bg-[#F5F5F5] px-3'>
             <Header></Header>
             <Outlet></Outlet>
 

@@ -43,17 +43,17 @@ const InstallList = () => {
     return (
         <div>
             <h3 className='text-3xl font-bold text-center mt-3'>Your Installed Apps</h3>
-            <p className=' md:text-sm opacity-80 text-center mt-3'>Explore All Trending Apps on the Market developed by us</p>
+            <p className=' md:text-sm opacity-80 text-center mt-3 px-10 md:px-0'>Explore All Trending Apps on the Market developed by us</p>
 
             <div >
-                <div className='flex justify-between items-center mb-2'>
+                <div className='flex justify-between items-center mb-2 px-6 md:p-1.5'>
                     <h3 className='font-bold'> {installed.length} Apps Found</h3>
-                    <button className="btn" popoverTarget="popover-1" style={{ anchorName: "--anchor-1" } /* as React.CSSProperties */}>
+                    <button className="btn" popoverTarget="popover-1" style={{ anchorName: "--anchor-1" } }>
                         Sort By Download Size
                     </button>
 
                     <ul className="dropdown menu w-52 rounded-box bg-base-100 shadow-sm"
-                        popover="auto" id="popover-1" style={{ positionAnchor: "--anchor-1" } /* as React.CSSProperties */}>
+                        popover="auto" id="popover-1" style={{ positionAnchor: "--anchor-1" }}>
                         <li><a onClick={() => handleSort('HL')}>High-Low</a></li>
                         <li><a onClick={() => handleSort('LH')}>Low-High</a></li>
                     </ul>

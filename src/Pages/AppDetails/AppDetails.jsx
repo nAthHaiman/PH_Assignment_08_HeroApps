@@ -41,7 +41,7 @@ const AppDetails = () => {
 
     return (
         <div>
-            <div className='mt-[60px] px-9 pb-10 flex flex-col md:flex-row  items-center gap-10 border-b-2 border-gray-400/40'>
+            <div className='mt-[60px] px-9 pb-10 flex flex-col lg:flex-row  items-center gap-10 border-b-2 border-gray-400/40'>
                 <img className='h-[250px] x' src={clickData.image} alt="" srcset="" />
                 <div className='w-full '>
                     <div className=' border-b-2 border-gray-300/50 mb-5' >

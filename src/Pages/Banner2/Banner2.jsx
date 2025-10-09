@@ -3,7 +3,7 @@ import banImg from '../../assets/hero.png'
 const Banner2 = () => {
     return (
         <div>
-            <img className='max-w-[400px] md:max-w-[500px] mx-auto' src={banImg} alt="" />
+            <img className='max-w-[300px] md:max-w-[350px] lg:max-w-[380px] xl:max-w-[400px] mx-auto' src={banImg} alt="" />
             <div class="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white text-center py-6 md:py-10 rounded-xl max-w-[380px] md:max-w-full mx-auto">
                 <h2 class="text-2xl md:text-4xl font-bold mb-4 md:mb-8">
                     Trusted By Millions, Built For You

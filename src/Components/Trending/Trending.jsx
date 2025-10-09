@@ -9,7 +9,7 @@ const Trending = ({ data }) => {
                 <h3 className='text-3xl font-bold mb-3'>Trending Apps</h3>
                 <p className='text-sm opacity-80'>Explore All Trending Apps on the Market developed by us</p>
             </div>
-            <div className='grid grid-cols-1 md:grid-cols-4 justify-items-center mx-auto gap-2 md:mt-6 gap-y-3'>
+            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4  justify-items-center mx-auto gap-2 md:mt-6 gap-y-3'>
                 {
                     data.map(singleData => <TrendingPlace singleData={singleData}></TrendingPlace>)
                 }
