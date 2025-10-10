@@ -15,8 +15,10 @@ const Banner = () => {
                             At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.
                         </p>
                         <div className='flex gap-2 justify-center'>
-                            <button className="btn btn-outline px-4 py-6 w-[130px]  md:w-[135px] lg:w-[140px] xl:w-[150px]"><span><img className='h-[30px] w-[30px]' src={playStoreImg} alt="" /></span> Google Play</button>
-                            <button className="btn btn-outline px-4 py-6 w-[130px]  md:w-[135px] lg:w-[140px] xl:w-[150px]"><span><img className='h-[30px] w-[30px]' src={appStoreImg} alt="" /></span>App Store</button>
+                            <a href="https://play.google.com/store/games?hl=en" target="_blank">
+                            <button className="btn btn-outline px-4 py-6 w-[130px]  md:w-[135px] lg:w-[140px] xl:w-[150px]"><span><img className='h-[30px] w-[30px]' src={playStoreImg} alt="" /></span> Google Play</button></a>
+
+                           <a href="https://www.apple.com/app-store/" target="_blank"><button className="btn btn-outline px-4 py-6 w-[130px]  md:w-[135px] lg:w-[140px] xl:w-[150px]"><span><img className='h-[30px] w-[30px]' src={appStoreImg} alt="" /></span>App Store</button></a>
                         </div>
 
                     </div>
