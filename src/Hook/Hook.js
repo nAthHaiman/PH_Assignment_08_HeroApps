@@ -9,7 +9,7 @@ const useApplications=() =>{
 
     useEffect(()=> {
         setLoading(true);
-        axios('../public/data.json').then(res => setApplications(res.data)).finally(() => setLoading(false))
+        axios('/data.json').then(res => setApplications(res.data)).finally(() => setLoading(false))
     } , [])
 
     return {applications , loading }

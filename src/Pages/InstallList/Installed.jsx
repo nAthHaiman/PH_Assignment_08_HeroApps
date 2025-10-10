@@ -11,7 +11,7 @@ const Installed = ({ single , handleRemove }) => {
 
 
     return (
-        <div className='bg-white flex flex-col md:flex-row justify-between mb-4 p-4 md:p-3 items-center border-1 border- rounded-2xl '>
+        <div className='bg-white flex flex-col md:flex-row justify-between mb-4 p-4 md:p-3 items-center border-1 border-blue-200/80 rounded-2xl '>
             <div className='flex  gap-10 md:gap-4 items-center mb-3 md:mb-0 
             '>
                 <img className='w-[120px] h-[70px]' src={single.image} alt="" />

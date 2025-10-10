@@ -31,12 +31,12 @@ let router = createBrowserRouter([
       },
       {
         path: '/appdetails/:id',
-        loader: () => fetch('../public/data.json'),
+        loader: () => fetch('/data.json'),
         Component: AppDetails,
       },
       {
         path: 'installed',
-        loader: () => fetch('../public/data.json'),
+        loader: () => fetch('/data.json'),
         element: 
           <InstallList></InstallList>
 
